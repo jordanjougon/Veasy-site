@@ -1,18 +1,24 @@
 import { NextRequest, NextResponse } from "next/server";
-import { after } from "next/server";
 
 /**
  * Liens courts pour les partenariats créateurs.
  *
- *   veasy.pro/p/ana  ->  /telecharger?utm_source=tiktok&utm_medium=creator&utm_campaign=ana
+ *   veasy.pro/p/manu  ->  /telecharger?utm_source=tiktok&utm_medium=creator&utm_campaign=manu
  *
- * Le slug est libre : aucun déploiement n'est nécessaire pour ajouter un créateur.
+ * Le slug est vérifié en base : seuls les partenaires déclarés dans
+ * `partenaires_codes`, actifs et non expirés, déclenchent une attribution.
+ * Un slug inconnu redirige quand même vers la page de téléchargement — un
+ * lien ne doit jamais casser — mais sans campagne et sans clic enregistré,
+ * pour ne pas polluer les statistiques avec des créateurs fantômes.
+ *
+ * Ajouter un partenaire ne demande donc aucun déploiement : une ligne en base
+ * suffit.
+ *
  * Les UTM sont posés côté serveur, donc ni un raccourcisseur ni un Linktree
- * ne peuvent casser l'attribution PostHog.
- *
- * En parallèle, le clic est enregistré dans Supabase pour permettre l'attribution
- * des inscriptions (voir le hook `hook_attribuer_createur`). L'IP n'est jamais
- * stockée : elle est hachée avec un sel qui ne quitte pas la base.
+ * ne peuvent casser l'attribution PostHog. Le clic sert à rapprocher les
+ * inscriptions du créateur (voir `reclamer_clic` et `hook_attribuer_createur`).
+ * L'IP n'est jamais stockée : elle est hachée avec un sel qui ne quitte pas
+ * la base.
  */
 
 // Clé publiable Supabase : conçue pour être exposée, protégée par RLS.
@@ -25,9 +31,16 @@ function visitorIp(req: NextRequest): string | null {
   return req.headers.get("x-real-ip");
 }
 
-async function enregistrerClic(creator: string, ip: string) {
+/**
+ * Enregistre le clic et indique si le créateur est réellement déclaré.
+ *
+ * En cas d'indisponibilité, on répond `true` : mieux vaut une campagne posée
+ * sans clic enregistré — les statistiques PostHog restent justes — qu'un
+ * partenaire réel traité comme inconnu le temps d'un incident.
+ */
+async function enregistrerClic(creator: string, ip: string): Promise<boolean> {
   try {
-    await fetch(`${SUPABASE_URL}/rest/v1/rpc/enregistrer_clic`, {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/enregistrer_clic`, {
       method: "POST",
       headers: {
         apikey: SUPABASE_KEY,
@@ -37,8 +50,11 @@ async function enregistrerClic(creator: string, ip: string) {
       body: JSON.stringify({ p_creator: creator, p_ip: ip }),
       signal: AbortSignal.timeout(2000),
     });
+    if (!res.ok) return true;
+    return (await res.json()) === true;
   } catch {
     // L'attribution est un bonus : jamais au prix de la redirection.
+    return true;
   }
 }
 
@@ -49,13 +65,15 @@ export async function GET(
   const { creator } = await params;
   const slug = creator.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40);
 
-  const url = new URL("/telecharger", req.url);
-  url.searchParams.set("utm_source", "tiktok");
-  url.searchParams.set("utm_medium", "creator");
-  if (slug) url.searchParams.set("utm_campaign", slug);
-
   const ip = visitorIp(req);
-  if (slug && ip) after(() => enregistrerClic(slug, ip));
+  const connu = slug && ip ? await enregistrerClic(slug, ip) : false;
+
+  const url = new URL("/telecharger", req.url);
+  if (connu) {
+    url.searchParams.set("utm_source", "tiktok");
+    url.searchParams.set("utm_medium", "creator");
+    url.searchParams.set("utm_campaign", slug);
+  }
 
   return NextResponse.redirect(url, 302);
 }
