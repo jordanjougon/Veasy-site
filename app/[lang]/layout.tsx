@@ -1,51 +1,27 @@
-import type { Metadata, Viewport } from "next";
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
-import LangAttribute from "@/components/LangAttribute";
-import { getDictionary, supportedLocales } from "@/lib/getDictionary";
+import type { Viewport } from "next";
+import { Manrope } from "next/font/google";
+import { notFound } from "next/navigation";
+import Medidas from "@/components/Medidas";
+import Barra from "@/components/site/Barra";
+import Fim from "@/components/site/Fim";
+import Simbolos from "@/components/site/Simbolos";
+import Topo from "@/components/site/Topo";
+import { getDictionary, hasLocale, supportedLocales } from "@/lib/getDictionary";
+import { Providers } from "../providers";
+import "./site.css";
+
+const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--letra", display: "swap" });
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  themeColor: "#06333e",
 };
 
-export async function generateStaticParams() {
+// Les trois langues sont générées au build ; toute autre adresse est une 404.
+export const dynamicParams = false;
+export function generateStaticParams() {
   return supportedLocales.map((lang) => ({ lang }));
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}): Promise<Metadata> {
-  const { lang } = await params;
-  const t = await getDictionary(lang);
-  const isFr = lang === "fr";
-  const isEn = lang === "en";
-  const canonicalUrl = isFr
-    ? "https://veasy.pro/fr"
-    : isEn
-    ? "https://veasy.pro/en"
-    : "https://veasy.pro/pt-BR";
-  return {
-    title: t.metadata.siteTitle,
-    description: t.metadata.siteDescription,
-    openGraph: {
-      title: t.metadata.ogTitle,
-      description: t.metadata.ogDescription,
-      url: canonicalUrl,
-      siteName: "Veasy",
-      locale: isFr ? "fr_FR" : isEn ? "en_US" : "pt_BR",
-      type: "website",
-    },
-    alternates: {
-      languages: {
-        "pt-BR": "https://veasy.pro/pt-BR",
-        fr: "https://veasy.pro/fr",
-        en: "https://veasy.pro/en",
-      },
-    },
-  };
 }
 
 export default async function LangLayout({
@@ -56,12 +32,23 @@ export default async function LangLayout({
   params: Promise<{ lang: string }>;
 }) {
   const { lang } = await params;
+  if (!hasLocale(lang)) notFound();
+  const t = await getDictionary(lang);
+  const prefixo = `/${lang}`;
+
   return (
-    <>
-      <LangAttribute lang={lang} />
-      <Nav lang={lang} />
-      <main className="flex-1 pt-16">{children}</main>
-      <Footer lang={lang} />
-    </>
+    <html lang={lang} className={manrope.variable}>
+      <body>
+        <Providers>
+          <Simbolos />
+          <a className="pular" href="#conteudo">{t.nav.pular}</a>
+          <Topo lang={lang} textos={t.nav} />
+          <main id="conteudo" tabIndex={-1}>{children}</main>
+          <Fim prefixo={prefixo} t={t} />
+          <Barra prefixo={prefixo} nota={t.fim.barra} rotulo={t.nav.baixar} />
+        </Providers>
+        <Medidas />
+      </body>
+    </html>
   );
 }
