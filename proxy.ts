@@ -6,6 +6,9 @@ const locales = ["fr", "en", "pt-BR"];
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
+  // Partner page: it lives outside app/[lang], so /fr/parceiros doesn't exist
+  if (pathname === "/parceiros") return NextResponse.next();
+
   // Already on a language-prefixed route — do nothing
   const pathnameHasLocale = locales.some(
     (locale) =>
