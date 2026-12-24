@@ -49,6 +49,21 @@ function escolherIdioma(lang: Locale, link: HTMLAnchorElement) {
   link.hash = window.location.hash;
 }
 
+/**
+ * Les liens d'ancre de la page. Un lien natif crée une étape d'historique que Next ne
+ * reconnaît pas : « retour » changerait l'adresse sans changer la page.
+ */
+function seguirAncora(e: MouseEvent) {
+  if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const link = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+  const destino = link && document.getElementById(link.hash.slice(1));
+  if (!destino) return;
+  e.preventDefault();
+  if (window.location.hash !== link.hash) window.history.pushState(null, "", link.hash);
+  destino.scrollIntoView();
+  if (destino.tabIndex === -1 && destino.hasAttribute("tabindex")) destino.focus({ preventScroll: true });
+}
+
 type Props = { lang: Locale; textos: Textos["nav"] };
 
 export default function Topo({ lang, textos }: Props) {
@@ -57,6 +72,11 @@ export default function Topo({ lang, textos }: Props) {
   const topo = useRef<HTMLElement>(null);
   const [aberto, setAberto] = useState<"menu" | "idiomas" | null>(null);
   const tom = useSyncExternalStore(seguirRolagem, () => lerTom(pagina), () => TOM[pagina] ?? "claro");
+
+  useEffect(() => {
+    document.addEventListener("click", seguirAncora);
+    return () => document.removeEventListener("click", seguirAncora);
+  }, []);
 
   // Un clic ailleurs, un défilement ou Échap referme
   useEffect(() => {
@@ -86,7 +106,12 @@ export default function Topo({ lang, textos }: Props) {
         <nav className={`menu${aberto === "menu" ? " aberto" : ""}`} id="menu" aria-label={textos.principal}>
           <Link href={`${prefixo}/comment-ca-marche`} aria-current={aqui("/comment-ca-marche")} onClick={fechar}>{textos.como}</Link>
           <Link href={`${prefixo}/pvt-france`} aria-current={aqui("/pvt-france")} onClick={fechar}>{textos.visto}</Link>
-          <Link href={pagina === "" ? "#posso-ir" : `${prefixo}#posso-ir`} onClick={fechar}>{textos.posso}</Link>
+          {/* Sur l'accueil, un lien simple : <Link> préchargerait « / », que Vercel refuse (404) */}
+          {pagina === "" ? (
+            <a href="#posso-ir" onClick={fechar}>{textos.posso}</a>
+          ) : (
+            <Link href={`${prefixo}#posso-ir`} onClick={fechar}>{textos.posso}</Link>
+          )}
         </nav>
         <div className="idiomas">
           <button
