@@ -96,7 +96,7 @@ const pt = {
 
     consultaTitulo: "No dia da consulta, você sabe o que levar",
     consultaGuia: APP_1_8
-      ? "Você marca o horário no site do consulado e anota no Veasy. O app vira este cartão, com o endereço de um lado e a lista do outro."
+      ? "Você marca o horário no site do consulado e anota no Veasy. O app vira este cartão, com o endereço de um lado e a lista do outro. Antes do grande dia, você ensaia o atendimento em casa: os papéis para entregar, as digitais e uma pergunta."
       : "Você marca o horário no site do consulado e anota no Veasy. O app guarda a data e o endereço, e mostra o que levar no dia.",
     consultaTexto:
       "O pedido é feito no Brasil, em São Paulo, no Rio de Janeiro ou em Brasília, conforme onde você mora. A resposta costuma levar de 2 a 4 semanas.",
@@ -108,6 +108,9 @@ const pt = {
           "O planejamento, pela data da partida ou da consulta",
           "Os lembretes no celular",
           "O caderno de carimbos e o cartão da consulta",
+          "A declaração de retorno, já preenchida e pronta para assinar",
+          "Uma primeira análise de documento pela Veasy IA",
+          "O ensaio do atendimento, até a primeira pergunta",
           "O Modo descoberta, para olhar tudo sem criar conta",
         ]
       : [
@@ -119,7 +122,7 @@ const pt = {
         ],
     premiumTitulo: "Veasy Premium, se você quiser",
     premiumTexto: APP_1_8
-      ? "A Veasy IA confere sua foto, sua carta de motivação e seu currículo. Você também recebe ajuda no formulário France-Visas e junta o dossiê em um único PDF. Assinatura mensal ou de 3 meses, com o preço mostrado na loja antes da compra."
+      ? "A Veasy IA lê seu passaporte, seu extrato bancário, seu seguro e sua carta, e diz o que corrigir. Ela também confere a foto, o currículo e suas cotações de seguro. Você ensaia o atendimento inteiro, com o balanço das suas respostas. As cartas para o médico e para o seu anfitrião ficam prontas para assinar. Você também recebe ajuda no formulário France-Visas e junta o dossiê em um único PDF. Um único pagamento por 12 meses, sem renovação automática, com o preço mostrado antes da compra."
       : "A Veasy IA confere sua foto, sua carta de motivação e seu currículo. Você também recebe ajuda para preencher o formulário France-Visas. Assinatura mensal ou de 3 meses, com o preço mostrado na loja antes da compra.",
 
     duvidasTitulo: "Antes de baixar",
@@ -130,7 +133,7 @@ const pt = {
       {
         p: "O app é pago?",
         r: APP_1_8
-          ? "Preparar o dossiê é gratuito: lista, explicações, planejamento, lembretes, caderno e cartão da consulta. O Premium é opcional."
+          ? "Preparar o dossiê é gratuito: lista, explicações, planejamento, lembretes, caderno e cartão da consulta. A primeira análise de documento e o começo do ensaio também são. O Premium é opcional."
           : "Preparar o dossiê é gratuito: lista, explicações, verificação dos pontos, planejamento e arquivos. O Premium é opcional.",
       },
       {
@@ -158,10 +161,10 @@ const pt = {
     telas: APP_1_8
       ? [
           { tela: "inicio", t: "Ele diz por onde começar", p: "Você abre o app e vê uma coisa só: o próximo documento. O resto fica guardado por ordem, para fazer agora ou mais perto da consulta." },
-          { tela: "documento", t: "Cada documento tem os seus pontos", p: "Validade, idioma, assinatura, tamanho da foto: o Veasy lista o que precisa estar certo e você confirma ponto por ponto. Para o passaporte são três, e nada para enviar." },
+          { tela: "documento", t: "Cada documento tem os seus pontos", p: "Validade, idioma, assinatura, tamanho da foto: o Veasy lista o que precisa estar certo e você confirma ponto por ponto. Para o passaporte são três, e nada para enviar. Se você quiser, a Veasy IA também pode ler o seu." },
           { tela: "caderno", t: "Pronto, ele ganha um carimbo", p: "O caderno de partida mostra o que já está feito e o que falta. Você folheia, toca em um espaço vazio e abre o documento." },
           { tela: "planejamento", t: "As datas se ajustam a você", p: "Indique o mês da partida e o app estima a consulta. Quando você tiver um horário de verdade, as datas mudam sozinhas." },
-          { tela: "consulta", t: "O dia chega e nada falta", p: "Endereço, hora e o que levar ficam em um cartão. Os lembretes avisam 30 dias antes, 7 dias antes e na véspera." },
+          { tela: "consulta", t: "O dia chega e nada falta", p: "Endereço, hora e o que levar ficam em um cartão. Os lembretes avisam 30 dias antes, 7 dias antes e na véspera. E, para chegar com calma, você ensaia o atendimento em casa." },
         ]
       : [
           { tela: "inicio", t: "Ele diz por onde começar", p: "O app mostra a sua etapa e os documentos prioritários: o passaporte e a identidade. Com os dois prontos, é hora de procurar um horário no consulado." },
@@ -188,9 +191,15 @@ const pt = {
       {
         p: "O que o Premium acrescenta?",
         r: APP_1_8
-          ? "A Veasy IA confere a foto, a carta de motivação e o currículo, com até 30 análises por mês. O Premium também ajuda no formulário France-Visas e junta o dossiê em um PDF para imprimir. A assinatura se renova sozinha e você cancela quando quiser."
+          ? "A verificação do dossiê: 60 análises para comparar com as regras do visto seu passaporte, seu extrato bancário, seu seguro, sua carta e suas cotações de seguro. O ensaio completo do atendimento, com o balanço das suas respostas. As cartas para o médico e para o seu anfitrião, prontas para assinar. A Veasy IA também confere a foto, a carta de motivação e o currículo, até 30 vezes por mês. E ainda tem a ajuda no formulário France-Visas e o dossiê reunido em um PDF para imprimir. Você paga uma única vez por 12 meses: nada se renova automaticamente."
           : "A Veasy IA confere a foto, a carta de motivação e o currículo, com até 30 análises por mês. O Premium também ajuda a preencher o formulário France-Visas. A assinatura se renova sozinha e você cancela quando quiser.",
       },
+      ...(APP_1_8
+        ? [
+            { p: "A Veasy IA pode errar?", r: "Pode. Ela lê datas, nomes e valores, e o Veasy avisa o que não conseguiu verificar. Releia sempre os seus documentos: quem decide é o consulado." },
+            { p: "O ensaio mostra as perguntas reais do consulado?", r: "Não, são exemplos para você treinar. No dia, podem perguntar outra coisa, ou não perguntar nada. As suas respostas não são ouvidas nem enviadas." },
+          ]
+        : []),
       {
         p: "Funciona para outras nacionalidades?",
         r: "Sim. O app prepara o PVT para a França de quem tem passaporte do Brasil, da Argentina, da Austrália, do Canadá, do Chile, da Colômbia, do Equador, do México, do Peru ou do Uruguai.",

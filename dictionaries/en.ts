@@ -95,7 +95,7 @@ const en: Textos = {
 
     consultaTitulo: "On appointment day, you know what to bring",
     consultaGuia: APP_1_8
-      ? "You book your slot on the consulate's website and note it in Veasy. The app turns it into this card, with the address on one side and the list on the other."
+      ? "You book your slot on the consulate's website and note it in Veasy. The app turns it into this card, with the address on one side and the list on the other. Before the big day, you rehearse at the counter from home: the papers to hand over, the fingerprints, then a question."
       : "You book your slot on the consulate's website and note it in Veasy. The app keeps the date and address, and shows you what to bring on the day.",
     consultaTexto:
       "You apply in Brazil, in São Paulo, Rio de Janeiro or Brasília, depending on where you live. An answer usually takes 2 to 4 weeks.",
@@ -107,6 +107,9 @@ const en: Textos = {
           "Your planning, based on your departure or appointment date",
           "Reminders on your phone",
           "The stamp notebook and the appointment card",
+          "The return declaration, already filled in and ready to sign",
+          "A first document analysis by Veasy AI",
+          "The appointment rehearsal, up to the first question",
           "Discovery mode, to look around without an account",
         ]
       : [
@@ -118,7 +121,7 @@ const en: Textos = {
         ],
     premiumTitulo: "Veasy Premium, if you want it",
     premiumTexto: APP_1_8
-      ? "Veasy AI checks your photo, your motivation letter and your CV. You also get help with the France-Visas form and can put your whole file into a single PDF. Monthly or 3-month subscription, with the price shown in the store before you buy."
+      ? "Veasy AI reads your passport, bank statement, insurance and letter, and tells you what to fix. It also checks your photo, your CV and your insurance quotes. You rehearse the whole appointment, with a review of your answers. The letters for your doctor and your host are ready to sign. You also get help with the France-Visas form and can put your whole file into a single PDF. One payment for 12 months, no automatic renewal, with the price shown before you buy."
       : "Veasy AI checks your photo, your motivation letter and your CV. You also get help filling in the France-Visas form. Monthly or 3-month subscription, with the price shown in the store before you buy.",
 
     duvidasTitulo: "Before you download",
@@ -129,7 +132,7 @@ const en: Textos = {
       {
         p: "Do I have to pay for the app?",
         r: APP_1_8
-          ? "Preparing your file is free: list, explanations, planning, reminders, notebook and appointment card. Premium is optional."
+          ? "Preparing your file is free: list, explanations, planning, reminders, notebook and appointment card. Your first document analysis and the start of the rehearsal are free too. Premium is optional."
           : "Preparing your file is free: list, explanations, checks, planning and files. Premium is optional.",
       },
       { p: "Do I need to speak French?", r: "A French certificate helps, but it isn't required. Your motivation letter and CV, however, must be in French." },
@@ -145,10 +148,10 @@ const en: Textos = {
     telas: APP_1_8
       ? [
           { tela: "inicio", t: "It tells you where to start", p: "You open the app and see one thing only: the next document. The rest is kept in order, to do now or closer to your appointment." },
-          { tela: "documento", t: "Each document has its own checks", p: "Validity, language, signature, photo size: Veasy lists what has to be right and you confirm point by point. For the passport there are three, and nothing to upload." },
+          { tela: "documento", t: "Each document has its own checks", p: "Validity, language, signature, photo size: Veasy lists what has to be right and you confirm point by point. For the passport there are three, and nothing to upload. If you like, Veasy AI can read it too." },
           { tela: "caderno", t: "Once ready, it gets a stamp", p: "The departure notebook shows what's done and what's missing. You flip through it, tap an empty space and the document opens." },
           { tela: "planejamento", t: "Dates adapt to you", p: "Enter your departure month and the app estimates your appointment. When you have a real slot, the dates change by themselves." },
-          { tela: "consulta", t: "The day comes and nothing is missing", p: "Address, time and what to bring fit on one card. Reminders arrive 30 days before, 7 days before and the day before." },
+          { tela: "consulta", t: "The day comes and nothing is missing", p: "Address, time and what to bring fit on one card. Reminders arrive 30 days before, 7 days before and the day before. And to arrive relaxed, you rehearse the appointment at home." },
         ]
       : [
           { tela: "inicio", t: "It tells you where to start", p: "The app shows your step and your priority documents: passport and ID. Once both are ready, it's time to look for a slot at the consulate." },
@@ -175,9 +178,15 @@ const en: Textos = {
       {
         p: "What does Premium add?",
         r: APP_1_8
-          ? "Veasy AI checks your photo, motivation letter and CV, with up to 30 analyses per month. Premium also helps with the France-Visas form and puts your file into a print-ready PDF. The subscription renews automatically and you can cancel at any time."
+          ? "The file check: 60 analyses to compare your passport, bank statement, insurance, letter and insurance quotes with the visa rules. The full appointment rehearsal, with a review of your answers. The letters for your doctor and your host, ready to sign. Veasy AI also checks your photo, motivation letter and CV, up to 30 times a month. You also get help with the France-Visas form and your whole file in a print-ready PDF. You pay once for 12 months: nothing renews automatically."
           : "Veasy AI checks your photo, motivation letter and CV, with up to 30 analyses per month. Premium also helps you fill in the France-Visas form. The subscription renews automatically and you can cancel at any time.",
       },
+      ...(APP_1_8
+        ? [
+            { p: "Can Veasy AI make mistakes?", r: "Yes. It reads dates, names and amounts, and Veasy flags what it couldn't check. Always reread your documents: the consulate decides." },
+            { p: "Does the rehearsal show the consulate's real questions?", r: "No, they're examples to help you practise. On the day, you may be asked something else, or nothing at all. Your answers are neither listened to nor sent." },
+          ]
+        : []),
       { p: "Does it work for other nationalities?", r: "Yes. The app prepares the France working holiday visa for passports from Brazil, Argentina, Australia, Canada, Chile, Colombia, Ecuador, Mexico, Peru and Uruguay." },
     ],
   },

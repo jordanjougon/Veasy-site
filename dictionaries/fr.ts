@@ -97,7 +97,7 @@ const fr: Textos = {
     // \u2060 : pas de coupure au trait d'union
     consultaTitulo: "Le jour du rendez\u2060-\u2060vous, vous savez quoi emporter",
     consultaGuia: APP_1_8
-      ? "Vous réservez votre créneau sur le site du consulat et vous le notez dans Veasy. L'app en fait cette carte, avec l'adresse d'un côté et la liste de l'autre."
+      ? "Vous réservez votre créneau sur le site du consulat et vous le notez dans Veasy. L'app en fait cette carte, avec l'adresse d'un côté et la liste de l'autre. Avant le jour J, vous répétez au guichet depuis chez vous : les papiers à donner, les empreintes, puis une question."
       : "Vous réservez votre créneau sur le site du consulat et vous le notez dans Veasy. L'app garde la date et l'adresse, et montre quoi emporter le jour J.",
     consultaTexto:
       "La demande se fait au Brésil, à São Paulo, Rio de Janeiro ou Brasília, selon votre lieu de résidence. La réponse prend en général 2 à 4 semaines.",
@@ -109,6 +109,9 @@ const fr: Textos = {
           "Le planning, selon la date du départ ou du rendez-vous",
           "Les rappels sur votre téléphone",
           "Le carnet de tampons et la carte du rendez-vous",
+          "La déclaration de retour, déjà remplie et prête à signer",
+          "Une première analyse de document par Veasy IA",
+          "La répétition du rendez-vous, jusqu'à la première question",
           "Le Mode découverte, pour tout regarder sans créer de compte",
         ]
       : [
@@ -120,7 +123,7 @@ const fr: Textos = {
         ],
     premiumTitulo: "Veasy Premium, si vous le souhaitez",
     premiumTexto: APP_1_8
-      ? "Veasy IA vérifie votre photo, votre lettre de motivation et votre CV. Vous êtes aussi aidé sur le formulaire France-Visas et vous réunissez le dossier dans un seul PDF. Abonnement mensuel ou de 3 mois, au prix affiché dans le store avant l'achat."
+      ? "Veasy IA lit votre passeport, votre relevé bancaire, votre assurance et votre lettre, et vous dit quoi corriger. Elle vérifie aussi la photo, le CV et vos devis d'assurance. Vous répétez tout le rendez-vous, avec le bilan de vos réponses. Les lettres pour le médecin et pour votre hôte sont prêtes à signer. Vous êtes aussi aidé sur le formulaire France-Visas et vous réunissez le dossier dans un seul PDF. Un seul paiement pour 12 mois, sans renouvellement automatique, au prix affiché avant l'achat."
       : "Veasy IA vérifie votre photo, votre lettre de motivation et votre CV. Vous êtes aussi aidé pour remplir le formulaire France-Visas. Abonnement mensuel ou de 3 mois, au prix affiché dans le store avant l'achat.",
 
     duvidasTitulo: "Avant de télécharger",
@@ -131,7 +134,7 @@ const fr: Textos = {
       {
         p: "L'app est-elle payante ?",
         r: APP_1_8
-          ? "Préparer son dossier est gratuit : liste, explications, planning, rappels, carnet et carte du rendez-vous. Le Premium est facultatif."
+          ? "Préparer son dossier est gratuit : liste, explications, planning, rappels, carnet et carte du rendez-vous. La première analyse de document et le début de la répétition le sont aussi. Le Premium est facultatif."
           : "Préparer son dossier est gratuit : liste, explications, vérification des points, planning et fichiers. Le Premium est facultatif.",
       },
       { p: "Faut-il parler français ?", r: "Un certificat de français aide, mais il n'est pas obligatoire. La lettre de motivation et le CV, eux, doivent être en français." },
@@ -147,10 +150,10 @@ const fr: Textos = {
     telas: APP_1_8
       ? [
           { tela: "inicio", t: "Elle vous dit par où commencer", p: "Vous ouvrez l'app et vous voyez une seule chose : le prochain document. Le reste est rangé dans l'ordre, à faire maintenant ou plus près du rendez-vous." },
-          { tela: "documento", t: "Chaque document a ses points à vérifier", p: "Validité, langue, signature, format de la photo : Veasy liste ce qui doit être juste et vous confirmez point par point. Pour le passeport, il y en a trois, et rien à envoyer." },
+          { tela: "documento", t: "Chaque document a ses points à vérifier", p: "Validité, langue, signature, format de la photo : Veasy liste ce qui doit être juste et vous confirmez point par point. Pour le passeport, il y en a trois, et rien à envoyer. Si vous le voulez, Veasy IA peut aussi le lire." },
           { tela: "caderno", t: "Une fois prêt, il reçoit un tampon", p: "Le carnet de départ montre ce qui est fait et ce qui manque. Vous le feuilletez, vous touchez une case vide et le document s'ouvre." },
           { tela: "planejamento", t: "Les dates s'adaptent à vous", p: "Indiquez le mois du départ et l'app estime le rendez-vous. Quand vous avez un vrai créneau, les dates changent toutes seules." },
-          { tela: "consulta", t: "Le jour J, il ne manque rien", p: "L'adresse, l'heure et la liste à emporter tiennent sur une carte. Les rappels arrivent 30 jours avant, 7 jours avant et la veille." },
+          { tela: "consulta", t: "Le jour J, il ne manque rien", p: "L'adresse, l'heure et la liste à emporter tiennent sur une carte. Les rappels arrivent 30 jours avant, 7 jours avant et la veille. Et pour arriver tranquille, vous répétez le rendez-vous chez vous." },
         ]
       : [
           { tela: "inicio", t: "Elle vous dit par où commencer", p: "L'app montre votre étape et les documents prioritaires : le passeport et la pièce d'identité. Une fois les deux prêts, c'est le moment de chercher un créneau au consulat." },
@@ -177,9 +180,15 @@ const fr: Textos = {
       {
         p: "Qu'apporte le Premium ?",
         r: APP_1_8
-          ? "Veasy IA vérifie la photo, la lettre de motivation et le CV, jusqu'à 30 analyses par mois. Le Premium aide aussi sur le formulaire France-Visas et réunit le dossier dans un PDF à imprimer. L'abonnement se renouvelle seul et se résilie à tout moment."
+          ? "Le contrôle du dossier : 60 analyses pour comparer aux règles du visa votre passeport, votre relevé bancaire, votre assurance, votre lettre et vos devis d'assurance. La répétition complète du rendez-vous, avec le bilan de vos réponses. Les lettres pour le médecin et pour votre hôte, prêtes à signer. Veasy IA vérifie aussi la photo, la lettre de motivation et le CV, jusqu'à 30 fois par mois. S'ajoutent l'aide sur le formulaire France-Visas et le dossier réuni dans un PDF à imprimer. Vous payez une seule fois pour 12 mois : rien ne se renouvelle automatiquement."
           : "Veasy IA vérifie la photo, la lettre de motivation et le CV, jusqu'à 30 analyses par mois. Le Premium aide aussi à remplir le formulaire France-Visas. L'abonnement se renouvelle seul et se résilie à tout moment.",
       },
+      ...(APP_1_8
+        ? [
+            { p: "Veasy IA peut-elle se tromper ?", r: "Oui. Elle lit les dates, les noms et les montants, et Veasy signale ce qu'il n'a pas pu vérifier. Relisez toujours vos documents : c'est le consulat qui décide." },
+            { p: "La répétition montre-t-elle les vraies questions du consulat ?", r: "Non, ce sont des exemples pour vous entraîner. Le jour J, on peut vous demander autre chose, ou ne rien vous demander. Vos réponses ne sont ni écoutées ni envoyées." },
+          ]
+        : []),
       { p: "L'app fonctionne-t-elle pour d'autres nationalités ?", r: "Oui. L'app prépare le PVT France avec un passeport du Brésil, d'Argentine, d'Australie, du Canada, du Chili, de Colombie, d'Équateur, du Mexique, du Pérou ou d'Uruguay." },
     ],
   },
