@@ -9,6 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/pvt-france",       priority: 0.9 },
     { path: "/comment-ca-marche", priority: 0.8 },
     { path: "/telecharger",      priority: 0.7 },
+    { path: "/confidentialite",  priority: 0.2 },
+    { path: "/conditions",       priority: 0.2 },
   ];
 
   return locales.flatMap((lang) =>

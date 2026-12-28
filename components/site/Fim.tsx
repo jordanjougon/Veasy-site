@@ -25,6 +25,8 @@ export default function Fim({ prefixo, t }: Props) {
             <Link href={`${prefixo}/comment-ca-marche`}>{t.nav.como}</Link>
             <Link href={`${prefixo}/pvt-france`}>{t.nav.visto}</Link>
             <Link href={`${prefixo}/telecharger`}>{t.nav.baixar}</Link>
+            <Link href={`${prefixo}/confidentialite`}>{t.nav.privacidade}</Link>
+            <Link href={`${prefixo}/conditions`}>{t.nav.termos}</Link>
             <a href="mailto:support@veasy.pro">support@veasy.pro</a>
           </nav>
         </div>

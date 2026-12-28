@@ -1,0 +1,380 @@
+{
+  "fr": {
+    "maj": "Mise à jour : 28 décembre 2026",
+    "confidentialite": {
+      "titre": "Politique de confidentialité",
+      "sections": [
+        {
+          "titre": "Qui est responsable",
+          "textes": [
+            "L'éditeur de Veasy est responsable de vos données. Pour toute question ou demande : support@veasy.pro."
+          ]
+        },
+        {
+          "titre": "Les données utilisées",
+          "textes": [
+            "Votre compte : e-mail, mot de passe (chiffré), prénom, nationalité, date de naissance et langue.",
+            "Votre dossier : documents et notes que vous ajoutez, réponses aux vérifications, éligibilité, mois de départ et rendez-vous.",
+            "Vos achats : offre, date et identifiant de transaction. Veasy ne reçoit jamais votre numéro de carte : Apple ou Google gère le paiement.",
+            "Votre utilisation de l'app : écrans visités, étapes franchies, modèle de téléphone, avis envoyés et, si vous répondez, comment vous avez connu Veasy. Ces mesures sont reliées à l'identifiant de votre compte, sans votre nom ni votre e-mail. Elles ne servent jamais à la publicité.",
+            "Si vous venez du lien d'un créateur partenaire : une empreinte de votre adresse IP, qui n'est plus utilisée après 48 heures, ou l'origine de l'installation donnée par Google Play.",
+            "Ces données servent à créer votre compte, préparer votre dossier, activer vos achats et améliorer Veasy."
+          ]
+        },
+        {
+          "titre": "Les documents envoyés à l'IA",
+          "textes": [
+            "Certains documents peuvent être lus par une intelligence artificielle, celle de notre prestataire Anthropic (Claude), aux États-Unis :",
+            "• photo d'identité, lettre de motivation et CV, pour vérifier leur forme et leur contenu ;",
+            "• passeport, justificatif de ressources (relevé bancaire, par exemple), assurance et lettre de motivation, pour le contrôle du dossier, lorsque votre version le propose ;",
+            "• devis d'assurance, dont le nom de la personne assurée s'il y figure, lorsque votre version le propose.",
+            "Depuis la version 2.0.0, Veasy demande votre accord avant d'envoyer un document à l'IA. Vous pouvez refuser et continuer à préparer votre dossier.",
+            "Anthropic supprime en principe ces fichiers sous 30 jours et ne s'en sert pas pour entraîner ses modèles. Il peut les garder plus longtemps si la loi l'exige ou en cas d'usage interdit de son service.",
+            "L'IA peut se tromper. Elle vous aide à relire votre dossier et ne prend aucune décision sur votre visa."
+          ]
+        },
+        {
+          "titre": "Ce que Veasy garde après une analyse",
+          "textes": [
+            "Passeport : noms, prénoms, dates de naissance, de délivrance et d'expiration.",
+            "Justificatif de ressources : noms des titulaires, date et résultat du contrôle. Ni le solde, ni les opérations.",
+            "Assurance : noms des assurés, dates et garanties.",
+            "Lettre de motivation, pour le contrôle du dossier : nom, date d'arrivée et durée du séjour.",
+            "Devis d'assurance : rien sur nos serveurs, le résultat reste sur votre téléphone.",
+            "Vérification de la photo, de la lettre et du CV : seulement le nombre de vérifications du mois.",
+            "L'analyse ne crée pas de copie du fichier chez Veasy. Si vous l'avez ajouté à votre dossier, il y reste jusqu'à ce que vous le retiriez."
+          ]
+        },
+        {
+          "titre": "Les documents sensibles",
+          "textes": [
+            "Un certificat médical contient des données de santé. Vous n'êtes pas obligé de l'ajouter : vous pouvez le marquer comme prêt sans l'envoyer. Il n'est jamais envoyé à l'IA.",
+            "Depuis la version 2.0.0, Veasy ne propose plus d'envoyer votre casier judiciaire : vous le vérifiez vous-même. Si vous l'aviez ajouté avant, vous pouvez le retirer depuis sa fiche."
+          ]
+        },
+        {
+          "titre": "Ce qui reste sur votre téléphone",
+          "textes": [
+            "Les informations écrites dans les lettres prêtes à signer, les résultats de vos devis et votre répétition du rendez-vous restent sur votre téléphone. La répétition n'écoute pas et n'enregistre pas vos réponses.",
+            "Selon vos réglages, ces données peuvent faire partie de la sauvegarde faite par Apple ou Google."
+          ]
+        },
+        {
+          "titre": "Le formulaire France-Visas",
+          "textes": [
+            "Il s'affiche dans un navigateur intégré à l'app. Veasy ne lit et n'enregistre ni vos réponses, ni vos identifiants, ni vos mots de passe. L'app relève seulement la version du site et la liste des documents exigés, pour rester à jour."
+          ]
+        },
+        {
+          "titre": "Qui reçoit vos données",
+          "textes": [
+            "Veasy ne vend pas vos données. Elles passent par ces prestataires, chacun pour son rôle :",
+            "• Supabase : compte, base de données et fichiers ;",
+            "• Anthropic : lecture des documents par l'IA ;",
+            "• RevenueCat : suivi des achats ;",
+            "• PostHog : mesure de l'utilisation, sur des serveurs dans l'Union européenne ;",
+            "• Apple et Google : paiement et téléchargement.",
+            "Vos fichiers sont dans un espace privé : les autres utilisateurs n'y ont pas accès. L'éditeur peut y accéder seulement si c'est nécessaire pour vous aider ou faire fonctionner le service.",
+            "Le site veasy.pro utilise PostHog pour mesurer les visites et Google Ads pour mesurer ses publicités. L'app n'utilise pas Google Ads."
+          ]
+        },
+        {
+          "titre": "Durée et suppression",
+          "textes": [
+            "Vos données sont gardées tant que votre compte existe, ou jusqu'à ce que vous les effaciez. « Réinitialiser mon dossier » efface votre dossier sans supprimer votre compte.",
+            "Vous pouvez supprimer votre compte dans Profil > Gérer mon compte. Vos données sont alors effacées chez Veasy, puis chez PostHog et RevenueCat. Vos avis peuvent être conservés sans lien avec vous. Si vous êtes venu par un créateur, une trace anonyme de l'inscription est gardée.",
+            "Supprimer le compte n'arrête pas un abonnement : il faut le résilier dans l'App Store ou Google Play."
+          ]
+        },
+        {
+          "titre": "Vos droits",
+          "textes": [
+            "Vous pouvez demander à consulter, corriger, supprimer ou récupérer vos données, limiter leur utilisation, vous y opposer ou retirer un accord. Écrivez à support@veasy.pro.",
+            "En cas de désaccord, vous pouvez saisir la CNIL en France, l'ANPD au Brésil ou l'autorité de votre pays."
+          ]
+        }
+      ]
+    },
+    "conditions": {
+      "titre": "Conditions d'utilisation",
+      "avant": [
+        "Les présentes conditions d'utilisation régissent l'accès et l'utilisation de l'application Veasy.",
+        "En utilisant l'application, vous acceptez les présentes conditions dans leur intégralité.",
+        "Veasy est une application d'aide à la préparation du Programme Vacances-Travail (PVT). Elle ne remplace pas les informations officielles fournies par les autorités compétentes (ambassades, consulats, sites gouvernementaux).",
+        "Les informations proposées dans l'application sont fournies à titre indicatif. Veasy ne garantit pas l'exactitude, l'exhaustivité ou l'actualité des informations.",
+        "L'utilisateur est seul responsable de l'utilisation qu'il fait de l'application et des décisions prises sur la base des informations fournies."
+      ],
+      "paiement": {
+        "titre": "Veasy Premium et paiement",
+        "textes": [
+          "Le pass 12 mois donne accès aux fonctions Premium décrites sur l'écran d'achat, pendant 12 mois à partir de l'achat.",
+          "Il se paie en une seule fois, au prix affiché avant l'achat. Il ne se renouvelle pas automatiquement. À la fin, vous gardez votre compte et vos documents, avec l'offre gratuite.",
+          "Les vérifications de la photo, de la lettre et du CV sont limitées à 30 par mois au total. Le pass est lié à votre compte Veasy : si vous supprimez votre compte, vous perdez l'accès restant.",
+          "Les abonnements continuent aux mêmes conditions. Ils se renouvellent automatiquement jusqu'à leur résiliation dans l'App Store ou Google Play, au moins 24 heures avant l'échéance. Supprimer l'app ou votre compte ne les arrête pas.",
+          "Apple ou Google encaisse le paiement. Pour changer d'avis ou demander un remboursement, adressez-vous à la boutique utilisée, ou écrivez à support@veasy.pro en cas de difficulté. Un achat remboursé met fin à l'accès correspondant. Vos droits prévus par la loi restent inchangés."
+        ]
+      },
+      "apres": [
+        "L'accès à l'application peut être suspendu, modifié ou interrompu à tout moment sans préavis.",
+        "L'utilisateur s'engage à ne pas utiliser l'application de manière frauduleuse ou contraire à la loi.",
+        "La création d'un compte implique la fourniture d'informations exactes. Toute utilisation abusive peut entraîner la suspension ou la suppression du compte.",
+        "L'ensemble du contenu de l'application est protégé. Toute reproduction, distribution ou modification sans autorisation est interdite.",
+        "Les présentes conditions peuvent être modifiées à tout moment. La poursuite de l'utilisation de l'application vaut acceptation des nouvelles conditions.",
+        "Le droit applicable est le droit français.",
+        "Pour toute question, vous pouvez nous contacter à l'adresse suivante : support@veasy.pro"
+      ]
+    }
+  },
+  "en": {
+    "maj": "Updated: 28 December 2026",
+    "confidentialite": {
+      "titre": "Privacy Policy",
+      "sections": [
+        {
+          "titre": "Who is responsible",
+          "textes": [
+            "The publisher of Veasy is responsible for your data. For any question or request: support@veasy.pro."
+          ]
+        },
+        {
+          "titre": "The data we use",
+          "textes": [
+            "Your account: email, password (encrypted), first name, nationality, date of birth and language.",
+            "Your file: documents and notes you add, answers to the checks, eligibility, departure month and appointment.",
+            "Your purchases: offer, date and transaction identifier. Veasy never receives your card number: Apple or Google handles the payment.",
+            "Your use of the app: screens visited, steps completed, phone model, feedback sent and, if you answer, how you heard about Veasy. This data is linked to your account identifier, without your name or email. It is never used for advertising.",
+            "If you come from a partner creator's link: a fingerprint of your IP address, no longer used after 48 hours, or the install source given by Google Play.",
+            "This data is used to create your account, prepare your file, activate your purchases and improve Veasy."
+          ]
+        },
+        {
+          "titre": "Documents sent to the AI",
+          "textes": [
+            "Some documents can be read by an artificial intelligence, run by our provider Anthropic (Claude) in the United States:",
+            "• identity photo, motivation letter and CV, to check their form and content;",
+            "• passport, proof of funds (a bank statement, for example), insurance and motivation letter, for the file check, when your version offers it;",
+            "• insurance quote, including the name of the insured person if it appears, when your version offers it.",
+            "From version 2.0.0, Veasy asks for your consent before sending a document to the AI. You can refuse and keep preparing your file.",
+            "Anthropic normally deletes these files within 30 days and does not use them to train its models. It may keep them longer if the law requires it or if its service is misused.",
+            "The AI can make mistakes. It helps you review your file and makes no decision about your visa."
+          ]
+        },
+        {
+          "titre": "What Veasy keeps after an analysis",
+          "textes": [
+            "Passport: surnames, first names, dates of birth, issue and expiry.",
+            "Proof of funds: account holders' names, date and result of the check. Neither the balance nor the transactions.",
+            "Insurance: insured persons' names, dates and cover.",
+            "Motivation letter, for the file check: name, arrival date and length of stay.",
+            "Insurance quote: nothing on our servers, the result stays on your phone.",
+            "Photo, letter and CV check: only the number of checks used that month.",
+            "The analysis does not create a copy of the file at Veasy. If you added it to your file, it stays there until you remove it."
+          ]
+        },
+        {
+          "titre": "Sensitive documents",
+          "textes": [
+            "A medical certificate contains health data. You do not have to add it: you can mark it as ready without uploading it. It is never sent to the AI.",
+            "From version 2.0.0, Veasy no longer offers to upload your criminal record: you check it yourself. If you added it before, you can remove it from its page."
+          ]
+        },
+        {
+          "titre": "What stays on your phone",
+          "textes": [
+            "What you write in the letters ready to sign, your quote results and your appointment rehearsal stay on your phone. The rehearsal does not listen to or record your answers.",
+            "Depending on your settings, this data may be part of the backup made by Apple or Google."
+          ]
+        },
+        {
+          "titre": "The France-Visas form",
+          "textes": [
+            "It opens in a browser built into the app. Veasy neither reads nor stores your answers, your credentials or your passwords. The app only records the website's version and the list of required documents, to stay up to date."
+          ]
+        },
+        {
+          "titre": "Who receives your data",
+          "textes": [
+            "Veasy does not sell your data. It goes through these providers, each for its own role:",
+            "• Supabase: account, database and files;",
+            "• Anthropic: reading of documents by the AI;",
+            "• RevenueCat: purchase tracking;",
+            "• PostHog: usage measurement, on servers in the European Union;",
+            "• Apple and Google: payment and download.",
+            "Your files are in a private space: other users cannot access them. The publisher can access them only if needed to help you or keep the service running.",
+            "The veasy.pro website uses PostHog to measure visits and Google Ads to measure its advertising. The app does not use Google Ads."
+          ]
+        },
+        {
+          "titre": "Retention and deletion",
+          "textes": [
+            "Your data is kept as long as your account exists, or until you delete it. Resetting your file erases it without deleting your account.",
+            "You can delete your account in Profile > Manage my account. Your data is then erased at Veasy, then at PostHog and RevenueCat. Your feedback may be kept with no link to you. If you came through a creator, an anonymous record of the sign-up is kept.",
+            "Deleting your account does not stop a subscription: you must cancel it in the App Store or Google Play."
+          ]
+        },
+        {
+          "titre": "Your rights",
+          "textes": [
+            "You can ask to view, correct, delete or retrieve your data, limit its use, object to it or withdraw your consent. Write to support@veasy.pro.",
+            "If you disagree with us, you can contact the CNIL in France, the ANPD in Brazil or the authority in your country."
+          ]
+        }
+      ]
+    },
+    "conditions": {
+      "titre": "Terms of Use",
+      "avant": [
+        "These terms of use govern access to and use of the Veasy application.",
+        "By using the application, you accept these terms in their entirety.",
+        "Veasy is an application to help prepare for the Working Holiday Programme (WHV). It does not replace official information provided by competent authorities (embassies, consulates, government websites).",
+        "The information provided in the application is for guidance purposes only. Veasy does not guarantee the accuracy, completeness or timeliness of the information.",
+        "The user is solely responsible for their use of the application and decisions made based on the information provided."
+      ],
+      "paiement": {
+        "titre": "Veasy Premium and payment",
+        "textes": [
+          "The 12-month pass gives access to the Premium features described on the purchase screen, for 12 months from the purchase.",
+          "It is paid once, at the price shown before you buy. It does not renew automatically. When it ends, you keep your account and documents, with the free offer.",
+          "Photo, letter and CV checks are limited to 30 per month in total. The pass is tied to your Veasy account: if you delete your account, you lose the remaining access.",
+          "Subscriptions continue on the same terms. They renew automatically until cancelled in the App Store or Google Play, at least 24 hours before the renewal date. Deleting the app or your account does not stop them.",
+          "Apple or Google takes the payment. To change your mind or ask for a refund, contact the store you used, or write to support@veasy.pro if you have trouble. A refunded purchase ends the corresponding access. Your legal rights remain unchanged."
+        ]
+      },
+      "apres": [
+        "Access to the application may be suspended, modified or interrupted at any time without notice.",
+        "The user agrees not to use the application in a fraudulent or unlawful manner.",
+        "Creating an account requires providing accurate information. Any misuse may result in the suspension or deletion of the account.",
+        "All content within the application is protected. Any reproduction, distribution or modification without authorisation is prohibited.",
+        "These terms may be modified at any time. Continued use of the application constitutes acceptance of the new terms.",
+        "The applicable law is French law.",
+        "For any questions, you can contact us at: support@veasy.pro"
+      ]
+    }
+  },
+  "pt-BR": {
+    "maj": "Atualização: 28 de dezembro de 2026",
+    "confidentialite": {
+      "titre": "Política de Privacidade",
+      "sections": [
+        {
+          "titre": "Quem é responsável",
+          "textes": [
+            "O editor do Veasy é responsável pelos seus dados. Para qualquer pergunta ou pedido: support@veasy.pro."
+          ]
+        },
+        {
+          "titre": "Os dados utilizados",
+          "textes": [
+            "Sua conta: e-mail, senha (criptografada), nome, nacionalidade, data de nascimento e idioma.",
+            "Seu dossiê: documentos e notas que você adiciona, respostas às verificações, elegibilidade, mês de partida e agendamento.",
+            "Suas compras: oferta, data e identificador da transação. O Veasy nunca recebe o número do seu cartão: a Apple ou o Google cuida do pagamento.",
+            "Seu uso do app: telas visitadas, etapas concluídas, modelo do celular, opiniões enviadas e, se você responder, como conheceu o Veasy. Essas medições são ligadas ao identificador da sua conta, sem seu nome nem seu e-mail. Elas nunca servem para publicidade.",
+            "Se você vem do link de um criador parceiro: uma impressão digital do seu endereço IP, que deixa de ser usada após 48 horas, ou a origem da instalação informada pelo Google Play.",
+            "Esses dados servem para criar sua conta, preparar seu dossiê, ativar suas compras e melhorar o Veasy."
+          ]
+        },
+        {
+          "titre": "Os documentos enviados à IA",
+          "textes": [
+            "Alguns documentos podem ser lidos por uma inteligência artificial, a do nosso prestador Anthropic (Claude), nos Estados Unidos:",
+            "• foto de identidade, carta de motivação e currículo, para conferir a forma e o conteúdo;",
+            "• passaporte, comprovante de recursos (extrato bancário, por exemplo), seguro e carta de motivação, para a conferência do dossiê, quando sua versão oferecer essa função;",
+            "• cotação de seguro, incluindo o nome da pessoa segurada se aparecer, quando sua versão oferecer essa função.",
+            "A partir da versão 2.0.0, o Veasy pede sua autorização antes de enviar um documento à IA. Você pode recusar e continuar preparando seu dossiê.",
+            "Em princípio, a Anthropic exclui esses arquivos em até 30 dias e não os usa para treinar seus modelos. Ela pode guardá-los por mais tempo se a lei exigir ou em caso de uso proibido do serviço.",
+            "A IA pode errar. Ela ajuda você a revisar seu dossiê e não toma nenhuma decisão sobre seu visto."
+          ]
+        },
+        {
+          "titre": "O que o Veasy guarda após uma análise",
+          "textes": [
+            "Passaporte: sobrenomes, nomes, datas de nascimento, de emissão e de validade.",
+            "Comprovante de recursos: nomes dos titulares, data e resultado da conferência. Nem o saldo, nem as movimentações.",
+            "Seguro: nomes dos segurados, datas e coberturas.",
+            "Carta de motivação, para a conferência do dossiê: nome, data de chegada e duração da estadia.",
+            "Cotação de seguro: nada em nossos servidores, o resultado fica no seu celular.",
+            "Conferência da foto, da carta e do currículo: apenas o número de conferências do mês.",
+            "A análise não cria uma cópia do arquivo no Veasy. Se você o adicionou ao seu dossiê, ele fica lá até você removê-lo."
+          ]
+        },
+        {
+          "titre": "Os documentos sensíveis",
+          "textes": [
+            "Um atestado médico contém dados de saúde. Você não é obrigado a adicioná-lo: pode marcá-lo como pronto sem enviar. Ele nunca é enviado à IA.",
+            "A partir da versão 2.0.0, o Veasy não oferece mais o envio dos seus antecedentes criminais: você mesmo confere o documento. Se você o adicionou antes, pode removê-lo na página dele."
+          ]
+        },
+        {
+          "titre": "O que fica no seu celular",
+          "textes": [
+            "As informações escritas nas cartas para assinar, os resultados das suas cotações e o ensaio do seu atendimento ficam no seu celular. O ensaio não escuta nem grava suas respostas.",
+            "Dependendo das suas configurações, esses dados podem fazer parte do backup feito pela Apple ou pelo Google."
+          ]
+        },
+        {
+          "titre": "O formulário France-Visas",
+          "textes": [
+            "Ele é exibido em um navegador integrado ao app. O Veasy não lê nem guarda suas respostas, suas credenciais ou suas senhas. O app registra apenas a versão do site e a lista de documentos exigidos, para se manter atualizado."
+          ]
+        },
+        {
+          "titre": "Quem recebe seus dados",
+          "textes": [
+            "O Veasy não vende seus dados. Eles passam por estes prestadores, cada um com seu papel:",
+            "• Supabase: conta, banco de dados e arquivos;",
+            "• Anthropic: leitura dos documentos pela IA;",
+            "• RevenueCat: acompanhamento das compras;",
+            "• PostHog: medição do uso, em servidores na União Europeia;",
+            "• Apple e Google: pagamento e download.",
+            "Seus arquivos ficam em um espaço privado: os outros usuários não têm acesso. O editor só pode acessá-los se for necessário para ajudar você ou manter o serviço funcionando.",
+            "O site veasy.pro usa o PostHog para medir as visitas e o Google Ads para medir seus anúncios. O app não usa o Google Ads."
+          ]
+        },
+        {
+          "titre": "Prazo e exclusão",
+          "textes": [
+            "Seus dados são guardados enquanto sua conta existir ou até você apagá-los. Reiniciar o dossiê apaga seu dossiê sem excluir sua conta.",
+            "Você pode excluir sua conta no Perfil, na página de gestão da conta. Seus dados são então apagados no Veasy e depois no PostHog e no RevenueCat. Suas opiniões podem ser mantidas sem ligação com você. Se você veio por um criador, um registro anônimo da inscrição é mantido.",
+            "Excluir a conta não cancela uma assinatura: é preciso cancelá-la na App Store ou no Google Play."
+          ]
+        },
+        {
+          "titre": "Seus direitos",
+          "textes": [
+            "Você pode pedir para consultar, corrigir, excluir ou recuperar seus dados, limitar o uso deles, se opor ou retirar uma autorização. Escreva para support@veasy.pro.",
+            "Em caso de desacordo, você pode recorrer à ANPD no Brasil, à CNIL na França ou à autoridade do seu país."
+          ]
+        }
+      ]
+    },
+    "conditions": {
+      "titre": "Termos de Uso",
+      "avant": [
+        "Os presentes termos de uso regem o acesso e a utilização do aplicativo Veasy.",
+        "Ao utilizar o aplicativo, você aceita os presentes termos na íntegra.",
+        "O Veasy é um aplicativo de auxílio à preparação do Programa de Férias-Trabalho (PVT). Ele não substitui as informações oficiais fornecidas pelas autoridades competentes (embaixadas, consulados, sites governamentais).",
+        "As informações oferecidas no aplicativo são fornecidas a título indicativo. O Veasy não garante a exatidão, a completude ou a atualidade das informações.",
+        "O usuário é o único responsável pelo uso que faz do aplicativo e pelas decisões tomadas com base nas informações fornecidas."
+      ],
+      "paiement": {
+        "titre": "Veasy Premium e pagamento",
+        "textes": [
+          "O passe de 12 meses dá acesso às funções Premium descritas na tela de compra, durante 12 meses a partir da compra.",
+          "Ele é pago uma única vez, pelo preço mostrado antes da compra. Não se renova automaticamente. No fim, você mantém sua conta e seus documentos, com a oferta gratuita.",
+          "As conferências da foto, da carta e do currículo são limitadas a 30 por mês no total. O passe é ligado à sua conta Veasy: se você excluir a conta, perde o acesso restante.",
+          "As assinaturas continuam nas mesmas condições. Elas se renovam automaticamente até o cancelamento na App Store ou no Google Play, pelo menos 24 horas antes do vencimento. Excluir o app ou a conta não as cancela.",
+          "A Apple ou o Google recebe o pagamento. Para desistir ou pedir reembolso, fale com a loja utilizada ou escreva para support@veasy.pro em caso de dificuldade. Uma compra reembolsada encerra o acesso correspondente. Seus direitos previstos em lei não mudam."
+        ]
+      },
+      "apres": [
+        "O acesso ao aplicativo pode ser suspenso, modificado ou interrompido a qualquer momento sem aviso prévio.",
+        "O usuário compromete-se a não utilizar o aplicativo de forma fraudulenta ou contrária à lei.",
+        "A criação de uma conta implica o fornecimento de informações precisas. Qualquer uso indevido pode resultar na suspensão ou exclusão da conta.",
+        "Todo o conteúdo do aplicativo é protegido. Qualquer reprodução, distribuição ou modificação sem autorização é proibida.",
+        "Os presentes termos podem ser modificados a qualquer momento. A continuação do uso do aplicativo equivale à aceitação dos novos termos.",
+        "O direito aplicável é o direito francês.",
+        "Para qualquer dúvida, você pode nos contatar no seguinte endereço: support@veasy.pro"
+      ]
+    }
+  }
+}

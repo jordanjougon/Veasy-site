@@ -8,8 +8,8 @@ export const BASE = "https://veasy.pro";
 // Sous /images : proxy.ts redirige /icon.png vers /fr/icon.png quand une langue est choisie.
 export const ICONES = { icon: "/images/app-icon.png", apple: "/images/app-icon.png" };
 
-/** Les quatre pages publiques. Les adresses ne changent pas : elles sont indexées et partagées. */
-export type Pagina = "" | "/pvt-france" | "/comment-ca-marche" | "/telecharger";
+/** Les pages publiques. Les adresses ne changent pas : elles sont indexées et partagées. */
+export type Pagina = "" | "/pvt-france" | "/comment-ca-marche" | "/telecharger" | "/confidentialite" | "/conditions";
 
 const OG_LOCALE: Record<Locale, string> = { "pt-BR": "pt_BR", fr: "fr_FR", en: "en_US" };
 

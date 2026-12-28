@@ -697,3 +697,8 @@ body .rodape { padding-bottom: 116px; }
   .papeis-palco { position: relative; }
   .puxar svg { opacity: 1; }
 }
+
+/* ── Confidentialité et conditions ── */
+.legal { max-width: 760px; margin-inline: auto; padding: 120px 20px 72px; }
+.legal h2 { margin-top: 40px; font-size: 1.375rem; line-height: 1.3; }
+.legal p { margin-top: 12px; color: var(--tinta-2); text-wrap: pretty; }

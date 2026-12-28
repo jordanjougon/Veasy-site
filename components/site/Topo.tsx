@@ -15,6 +15,8 @@ const TOM: Record<Pagina, Tom> = {
   "/pvt-france": "noite",
   "/comment-ca-marche": "claro",
   "/telecharger": "claro",
+  "/confidentialite": "claro",
+  "/conditions": "claro",
 };
 
 const IDIOMAS: [Locale, string, string][] = [

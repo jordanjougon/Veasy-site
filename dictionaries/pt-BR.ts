@@ -37,6 +37,8 @@ const pt = {
     baixar: "Baixar",
     idioma: "Idioma do site",
     rodape: "Rodapé",
+    privacidade: "Privacidade",
+    termos: "Termos de uso",
   },
 
   lojas: { appStore: "Baixar na", googlePlay: "Baixar no" },

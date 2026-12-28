@@ -37,6 +37,8 @@ const fr: Textos = {
     baixar: "Télécharger",
     idioma: "Langue du site",
     rodape: "Pied de page",
+    privacidade: "Confidentialité",
+    termos: "Conditions d'utilisation",
   },
 
   lojas: { appStore: "Disponible sur l'", googlePlay: "Disponible sur" },

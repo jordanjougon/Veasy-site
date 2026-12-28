@@ -37,6 +37,8 @@ const en: Textos = {
     baixar: "Get the app",
     idioma: "Site language",
     rodape: "Footer",
+    privacidade: "Privacy",
+    termos: "Terms of use",
   },
 
   lojas: { appStore: "Download on the", googlePlay: "Get it on" },
