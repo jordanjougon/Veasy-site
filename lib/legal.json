@@ -74,7 +74,7 @@
             "• Anthropic : lecture des documents par l'IA ;",
             "• RevenueCat : suivi des achats ;",
             "• PostHog : mesure de l'utilisation, sur des serveurs dans l'Union européenne ;",
-            "• Resend : envoi des e-mails d'information sur votre achat Premium, et des nouveautés, conseils et offres si vous les acceptez ;",
+            "• Resend : envoi de nos réponses et de notre aide par e-mail, des informations sur votre achat Premium, et des nouveautés, conseils et offres si vous les acceptez ;",
             "• Apple et Google : paiement et téléchargement.",
             "Vos fichiers sont dans un espace privé : les autres utilisateurs n'y ont pas accès. L'éditeur peut y accéder seulement si c'est nécessaire pour vous aider ou faire fonctionner le service.",
             "Le site veasy.pro utilise PostHog pour mesurer les visites et Google Ads pour mesurer ses publicités. L'app n'utilise pas Google Ads."
@@ -85,6 +85,7 @@
           "textes": [
             "Vos données sont gardées tant que votre compte existe, ou jusqu'à ce que vous les effaciez. « Réinitialiser mon dossier » efface votre dossier sans supprimer votre compte.",
             "Vous pouvez supprimer votre compte dans Profil > Gérer mon compte. Vos données sont alors effacées chez Veasy, puis chez PostHog et RevenueCat. Vos avis peuvent être conservés sans lien avec vous. Si vous êtes venu par un créateur, une trace anonyme de l'inscription est gardée.",
+            "Si vous nous écrivez, ou si nous vous aidons par e-mail, nous gardons votre adresse et nos échanges le temps de traiter votre demande, puis 12 mois au plus. Vous pouvez demander leur suppression à support@veasy.pro.",
             "Supprimer le compte n'arrête pas un abonnement : il faut le résilier dans l'App Store ou Google Play."
           ]
         },
@@ -203,7 +204,7 @@
             "• Anthropic: reading of documents by the AI;",
             "• RevenueCat: purchase tracking;",
             "• PostHog: usage measurement, on servers in the European Union;",
-            "• Resend: sending emails with information about your Premium purchase, and news, tips and offers if you agree;",
+            "• Resend: sending our replies and help by email, information about your Premium purchase, and news, tips and offers if you agree;",
             "• Apple and Google: payment and download.",
             "Your files are in a private space: other users cannot access them. The publisher can access them only if needed to help you or keep the service running.",
             "The veasy.pro website uses PostHog to measure visits and Google Ads to measure its advertising. The app does not use Google Ads."
@@ -214,6 +215,7 @@
           "textes": [
             "Your data is kept as long as your account exists, or until you delete it. Resetting your file erases it without deleting your account.",
             "You can delete your account in Profile > Manage my account. Your data is then erased at Veasy, then at PostHog and RevenueCat. Your feedback may be kept with no link to you. If you came through a creator, an anonymous record of the sign-up is kept.",
+            "If you write to us, or if we help you by email, we keep your address and our messages while we handle your request, then for up to 12 months. You can ask us to delete them at support@veasy.pro.",
             "Deleting your account does not stop a subscription: you must cancel it in the App Store or Google Play."
           ]
         },
@@ -332,7 +334,7 @@
             "• Anthropic: leitura dos documentos pela IA;",
             "• RevenueCat: acompanhamento das compras;",
             "• PostHog: medição do uso, em servidores na União Europeia;",
-            "• Resend: envio dos e-mails de informação sobre a sua compra Premium, e de novidades, dicas e ofertas, se você aceitar;",
+            "• Resend: envio das nossas respostas e da nossa ajuda por e-mail, das informações sobre a sua compra Premium, e de novidades, dicas e ofertas, se você aceitar;",
             "• Apple e Google: pagamento e download.",
             "Seus arquivos ficam em um espaço privado: os outros usuários não têm acesso. O editor só pode acessá-los se for necessário para ajudar você ou manter o serviço funcionando.",
             "O site veasy.pro usa o PostHog para medir as visitas e o Google Ads para medir seus anúncios. O app não usa o Google Ads."
@@ -343,6 +345,7 @@
           "textes": [
             "Seus dados são guardados enquanto sua conta existir ou até você apagá-los. Reiniciar o dossiê apaga seu dossiê sem excluir sua conta.",
             "Você pode excluir sua conta no Perfil, na página de gestão da conta. Seus dados são então apagados no Veasy e depois no PostHog e no RevenueCat. Suas opiniões podem ser mantidas sem ligação com você. Se você veio por um criador, um registro anônimo da inscrição é mantido.",
+            "Se você nos escrever, ou se ajudarmos você por e-mail, guardamos seu endereço e nossas mensagens enquanto tratamos seu pedido e, depois, por até 12 meses. Você pode pedir a exclusão em support@veasy.pro.",
             "Excluir a conta não cancela uma assinatura: é preciso cancelá-la na App Store ou no Google Play."
           ]
         },
