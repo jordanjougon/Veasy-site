@@ -280,7 +280,7 @@
           "textes": [
             "Alguns documentos podem ser lidos por uma inteligência artificial, a do nosso prestador Anthropic (Claude), nos Estados Unidos:",
             "• foto de identidade, carta de motivação e currículo, para conferir a forma e o conteúdo;",
-            "• passaporte, comprovante de recursos (extrato bancário, por exemplo), seguro e carta de motivação, para a conferência do dossiê, quando sua versão oferecer essa função;",
+            "• passaporte, comprovante de recursos (extrato bancário, por exemplo), seguro e carta de motivação, para a verificação do dossiê, quando sua versão oferecer essa função;",
             "• cotação de seguro, incluindo o nome da pessoa segurada se aparecer, quando sua versão oferecer essa função.",
             "A partir da versão 2.0.0, o Veasy pede sua autorização antes de enviar um documento à IA. Você pode recusar e continuar preparando seu dossiê.",
             "Em princípio, a Anthropic exclui esses arquivos em até 30 dias e não os usa para treinar seus modelos. Ela pode guardá-los por mais tempo se a lei exigir ou em caso de uso proibido do serviço.",
@@ -293,7 +293,7 @@
             "Passaporte: sobrenomes, nomes, datas de nascimento, de emissão e de validade.",
             "Comprovante de recursos: nomes dos titulares, data e resultado da conferência. Nem o saldo, nem as movimentações.",
             "Seguro: nomes dos segurados, datas e coberturas.",
-            "Carta de motivação, para a conferência do dossiê: nome, data de chegada e duração da estadia.",
+            "Carta de motivação, para a verificação do dossiê: nome, data de chegada e duração da estadia.",
             "Cotação de seguro: nada em nossos servidores, o resultado fica no seu celular.",
             "Conferência da foto, da carta e do currículo: apenas o número de conferências do mês.",
             "A análise não cria uma cópia do arquivo no Veasy. Se você o adicionou ao seu dossiê, ele fica lá até você removê-lo."
