@@ -109,6 +109,7 @@
         "textes": [
           "Le pass 12 mois donne accès aux fonctions Premium décrites sur l'écran d'achat, pendant 12 mois à partir de l'achat.",
           "Il se paie en une seule fois, au prix affiché avant l'achat. Il ne se renouvelle pas automatiquement. À la fin, vous gardez votre compte et vos documents, avec l'offre gratuite.",
+          "Le contrôle du dossier et la lecture des devis d'assurance sont limités à 60 analyses par période de 12 mois. Sans Premium, une première analyse est offerte. Un document illisible ou hors sujet n'est pas compté.",
           "Les vérifications de la photo, de la lettre et du CV sont limitées à 30 par mois au total. Le pass est lié à votre compte Veasy : si vous supprimez votre compte, vous perdez l'accès restant.",
           "Les abonnements continuent aux mêmes conditions. Ils se renouvellent automatiquement jusqu'à leur résiliation dans l'App Store ou Google Play, au moins 24 heures avant l'échéance. Supprimer l'app ou votre compte ne les arrête pas.",
           "Apple ou Google encaisse le paiement. Pour changer d'avis ou demander un remboursement, adressez-vous à la boutique utilisée, ou écrivez à support@veasy.pro en cas de difficulté. Un achat remboursé met fin à l'accès correspondant. Vos droits prévus par la loi restent inchangés."
@@ -235,6 +236,7 @@
         "textes": [
           "The 12-month pass gives access to the Premium features described on the purchase screen, for 12 months from the purchase.",
           "It is paid once, at the price shown before you buy. It does not renew automatically. When it ends, you keep your account and documents, with the free offer.",
+          "The file check and the reading of insurance quotes are limited to 60 analyses per 12-month period. Without Premium, a first analysis is free. An unreadable or unrelated document is not counted.",
           "Photo, letter and CV checks are limited to 30 per month in total. The pass is tied to your Veasy account: if you delete your account, you lose the remaining access.",
           "Subscriptions continue on the same terms. They renew automatically until cancelled in the App Store or Google Play, at least 24 hours before the renewal date. Deleting the app or your account does not stop them.",
           "Apple or Google takes the payment. To change your mind or ask for a refund, contact the store you used, or write to support@veasy.pro if you have trouble. A refunded purchase ends the corresponding access. Your legal rights remain unchanged."
@@ -361,6 +363,7 @@
         "textes": [
           "O passe de 12 meses dá acesso às funções Premium descritas na tela de compra, durante 12 meses a partir da compra.",
           "Ele é pago uma única vez, pelo preço mostrado antes da compra. Não se renova automaticamente. No fim, você mantém sua conta e seus documentos, com a oferta gratuita.",
+          "A conferência do dossiê e a leitura das cotações de seguro são limitadas a 60 análises por período de 12 meses. Sem Premium, a primeira análise é gratuita. Um documento ilegível ou fora do assunto não é contado.",
           "As conferências da foto, da carta e do currículo são limitadas a 30 por mês no total. O passe é ligado à sua conta Veasy: se você excluir a conta, perde o acesso restante.",
           "As assinaturas continuam nas mesmas condições. Elas se renovam automaticamente até o cancelamento na App Store ou no Google Play, pelo menos 24 horas antes do vencimento. Excluir o app ou a conta não as cancela.",
           "A Apple ou o Google recebe o pagamento. Para desistir ou pedir reembolso, fale com a loja utilizada ou escreva para support@veasy.pro em caso de dificuldade. Uma compra reembolsada encerra o acesso correspondente. Seus direitos previstos em lei não mudam."
